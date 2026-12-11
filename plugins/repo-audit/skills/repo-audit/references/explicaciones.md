@@ -177,7 +177,7 @@ sido tocado, que calcule ella misma la huella con `sha256sum scripts/audit_repo.
      nombran, como ejemplo de lo que se detecta, el ajuste que desactiva los permisos de Claude Code.
   4. *Cómo lo comprueba la persona:* (a) mirando qué librerías importa el script (el README trae el comando y
      cómo leer el resultado: ninguna sirve para conectarse a internet); (b) comparando el hash del fichero con el
-     publicado por el autor, que dice si alguien lo modificó; (c) pedíndote que le enseñes en el código cada
+     publicado por el autor, que dice si alguien lo modificó; (c) pidiéndote que le enseñes en el código cada
      hallazgo alto y por qué es un texto y no una llamada.
   5. *Por qué no se excluye a sí misma:* un "no me analices a mí" es justo el atajo que imitaría un atacante.
      Mejor un aviso claro que una excepción.
