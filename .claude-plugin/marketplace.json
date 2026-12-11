@@ -1,0 +1,11 @@
+{
+  "name": "h3x4b1t-tools",
+  "owner": { "name": "H3x4b1t" },
+  "plugins": [
+    {
+      "name": "repo-audit",
+      "source": "./plugins/repo-audit",
+      "description": "Audita un repositorio (skill, plugin, servidor MCP...) antes de instalarlo: análisis estático sin ejecutar nada e informe con veredicto."
+    }
+  ]
+}

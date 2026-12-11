@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.skill
+informe*.md
+informe*.json
+.DS_Store

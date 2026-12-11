@@ -1,0 +1,10 @@
+{
+  "name": "repo-audit",
+  "version": "3.0.0",
+  "description": "Audita un repositorio de GitHub (skill, plugin, servidor MCP, hook) antes de instalarlo: análisis estático de solo lectura, sin ejecutar nada, con informe y veredicto.",
+  "author": { "name": "H3x4b1t" },
+  "homepage": "https://github.com/H3x4b1t/repo-audit",
+  "repository": "https://github.com/H3x4b1t/repo-audit",
+  "license": "MIT",
+  "keywords": ["security", "audit", "skills", "mcp", "static-analysis"]
+}
